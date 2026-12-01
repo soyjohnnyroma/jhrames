@@ -1,28 +1,26 @@
-# Proyecto JH — Prototipo 0.1
+# JH Ramos — Prototipo v0.2
 
-Propuesta conceptual privada de presencia digital personal para Jaime Humberto Ramos Escobar.
+Sitio personal de demostración. No es un sitio oficial ni representa a la Catedral o a la Arquidiócesis.
 
-## Abrir
-Abre `index.html` en un navegador. No requiere instalación, servidor ni dependencias.
+## Publicación en Cloudflare Pages
+- Framework preset: None
+- Build command: dejar vacío
+- Build output directory: /
+- Root directory: dejar vacío
+- Rama: main
 
-## Publicar en Cloudflare Pages
-1. Crea un repositorio nuevo en GitHub.
-2. Sube el contenido de esta carpeta manteniendo la estructura.
-3. En Cloudflare Pages, conecta el repositorio.
-4. Framework preset: None.
-5. Build command: dejar vacío.
-6. Build output directory: `/` (raíz del proyecto).
+## Estructura
+- index.html: contenido y secciones
+- styles.css: identidad visual y diseño adaptable
+- script.js: menú e instalación PWA
+- manifest.json: identidad de la aplicación instalable
+- sw.js: caché y soporte básico sin conexión
+- assets/: fotografía e íconos
 
-## Importante
-- Esta es una maqueta privada, no un sitio oficial.
-- La fotografía es provisional y no debe publicarse sin autorización.
-- Los nombres de parroquias son referencias aportadas por el usuario y están pendientes de confirmación.
-- Los cargos actuales y demás datos deben verificarse con fuentes institucionales antes de una publicación pública.
-- La información de contacto está deliberadamente pendiente.
-- El nombre de autoría es **Johnny Roma**.
-
-## Archivos
-- `index.html`: estructura y contenido.
-- `styles.css`: diseño editorial adaptable.
-- `script.js`: menú móvil.
-- `assets/`: imágenes de referencia.
+## Importante antes de compartir
+- El repositorio debe permanecer privado mientras se revisan la fotografía y los contenidos.
+- La fotografía incluida es el retrato original provisional. No se ha sustituido por una imagen generada porque la fidelidad del rostro debe verificarse y aprobarse.
+- Las secciones pendientes están redactadas como invitación a completar la información con JH. No son datos biográficos inventados.
+- Confirmar con JH las fechas, denominaciones de cargos, trayectoria, citas y canales de contacto antes de publicar o difundir.
+- Esta PWA no es una aplicación nativa ni se publica en Play Store. Se instala desde el navegador cuando el dispositivo y navegador ofrecen la opción.
+- El modo sin conexión depende de que el sitio se haya cargado al menos una vez con conexión.
